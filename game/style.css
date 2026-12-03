@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c0a09; overflow: hidden; }
+body { min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", system-ui, sans-serif; }
+#stage { text-align: center; }
+#game { display: block; width: min(1280px, 100vw); height: auto; background: #17120e; border: 1px solid #3a2a1c; box-shadow: 0 0 60px rgba(255, 90, 20, 0.12); }
+#foot { color: #8a7a68; font-size: 13px; letter-spacing: 0.04em; margin: 10px 0 0; }
